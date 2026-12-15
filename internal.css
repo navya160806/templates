@@ -27,6 +27,7 @@ header {
 /* Navigation styling */
 nav ul {
     list-style: none;
+    
     background: #353b48;
     display: flex;
     justify-content: center;
