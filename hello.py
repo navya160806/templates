@@ -1,5 +1,6 @@
 def hello():
-    return "nn"
+    return "nn
+    "
 
 if __name__ == "__main__":
     print(hello())
